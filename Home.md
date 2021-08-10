@@ -12,5 +12,5 @@ Equipe:
 | Lucas Lopes      |   XX       |
 | Marcelo Araújo   |   XX       |
 | Marcos Floresta  |   XX       |
-| Moacir           |   XX       |
+| Moacir           | 17/0080366 |
 | Wictor Girardi   |   XX       |
