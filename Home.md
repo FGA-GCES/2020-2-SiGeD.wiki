@@ -13,4 +13,4 @@ Equipe:
 | Marcelo Araújo   |   XX       |
 | Marcos Floresta  |   XX       |
 | Moacir           | 17/0080366 |
-| Wictor Girardi   |   XX       |
+| Wictor Girardi   | 17/0047326 |
