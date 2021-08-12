@@ -2,15 +2,4 @@
 
 Repositório criado para gerenciar a documentação da equipe do projeto SiGeD da disciplina de Gerência Configuração e Evolução de Software.
 
-
-Equipe:
-
-| Aluno            | Matrícula  |
-|------------------|------------|
-| Arthur Rodrigues | 16/0112974 |
-| Gustavo Marques  |   XX       |
-| Lucas Lopes      |   XX       |
-| Marcelo Araújo   |   XX       |
-| Marcos Floresta  |   XX       |
-| Moacir           | 17/0080366 |
-| Wictor Girardi   | 17/0047326 |
+Documentação: https://fga-gces.github.io/2020-2-SiGeD/home/
